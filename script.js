@@ -383,7 +383,7 @@ const database = [
         }
     },
 
-    {
+        {
         category: 'EDITING APPS',
         id: 'alight-motion',
         name: 'Alight Motion',
@@ -405,6 +405,135 @@ const database = [
                 '7 DAYS': 8000,
                 '1 MONTH': 18000,
                 '1 YEAR': 25000
+            }
+        }
+    },
+
+        {
+        category: 'SPECIAL 12.12 APPS',
+        id: 'NETFLIX + DISNEY',
+        name: 'NETFLIX + DISNEY',
+        image: '',
+        stepLabels: ['Choose your plan', 'Choose duration'],
+        data: {
+            'SHARING': {
+                '1 DAY': 7000,
+                '7 DAYS': 28000,
+                '1 MONTH': 75000
+            }
+        }
+    },
+
+        {
+        category: 'SPECIAL 12.12 APPS',
+        id: 'NETFLIX + VIU',
+        name: 'NETFLIX + VIU',
+        image: '',
+        stepLabels: ['Choose your plan', 'Choose duration'],
+        data: {
+            'SHARING': {
+                '1 DAY': 4500,
+                '7 DAYS': 19000,
+                '1 MONTH': 40000
+            }
+        }
+    },
+
+        {
+        category: 'SPECIAL 12.12 APPS',
+        id: 'NETFLIX + HBO',
+        name: 'NETFLIX + HBO',
+        image: '',
+        stepLabels: ['Choose your plan', 'Choose duration'],
+        data: {
+            'SHARING': {
+                '1 DAY': 7000,
+                '7 DAYS': 28000,
+                '1 MONTH': 67000
+            }
+        }
+    },
+
+        {
+        category: 'SPECIAL 12.12 APPS',
+        id: 'DISNEY + VIU',
+        name: 'DISNEY + VIU',
+        image: '',
+        stepLabels: ['Choose your plan', 'Choose duration'],
+        data: {
+            'SHARING': {
+                '1 DAY': 5000,
+                '7 DAYS': 20000,
+                '1 MONTH': 30000
+            }
+        }
+    },
+
+        {
+        category: 'SPECIAL 12.12 APPS',
+        id: 'DISNEY + HBO',
+        name: 'DISNEY + HBO',
+        image: '',
+        stepLabels: ['Choose your plan', 'Choose duration'],
+        data: {
+            'SHARING': {
+                '1 DAY': 7000,
+                '7 DAYS': 28000,
+                '1 MONTH': 55000
+            }
+        }
+    },
+
+        {
+        category: 'SPECIAL 12.12 APPS',
+        id: 'VIU + HBO',
+        name: 'VIU + HBO',
+        image: '',
+        stepLabels: ['Choose your plan', 'Choose duration'],
+        data: {
+            'SHARING': {
+                '1 DAY': 4500,
+                '7 DAYS': 19000,
+                '1 MONTH': 31000
+            }
+        }
+    },
+
+        {
+        category: 'SPECIAL 12.12 APPS',
+        id: 'CANVA + CAPCUT',
+        name: 'CANVA + CAPCUT',
+        image: '',
+        stepLabels: ['Choose your plan', 'Choose duration'],
+        data: {
+            'SHARING': {
+                '1 DAY': 5000,
+                '7 DAYS': 13000,
+                'CANVA 1 MONTH + CAPCUT 7 DAYS': 23000
+            },
+            'PRIVATE': {
+                '7 DAYS': 26000,
+                '1 MONTH': 50000,
+                'CANVA 1 MONTH + CAPCUT 7 DAYS': 35000
+            }
+        }
+    },
+
+        {
+        category: 'SPECIAL 12.12 APPS',
+        id: 'CANVA + ALIGHT MOTION',
+        name: 'CANVA + ALIGHT MOTION',
+        image: '',
+        stepLabels: ['Choose your plan', 'Choose duration'],
+        data: {
+            'SHARING': {
+                '1 DAY': 3000,
+                '7 DAYS': 7000,
+                '1 MONTH': 20000
+            },
+            'PRIVATE': {
+                '7 DAYS': 11000,
+                '1 MONTH': 27000,
             }
         }
     },
