@@ -409,7 +409,7 @@ const database = [
         }
     },
 
-        {
+    {
         category: 'SPECIAL 12.12 APPS',
         id: 'NETFLIX + DISNEY',
         name: 'NETFLIX + DISNEY',
@@ -424,7 +424,7 @@ const database = [
         }
     },
 
-        {
+    {
         category: 'SPECIAL 12.12 APPS',
         id: 'NETFLIX + VIU',
         name: 'NETFLIX + VIU',
@@ -439,7 +439,7 @@ const database = [
         }
     },
 
-        {
+    {
         category: 'SPECIAL 12.12 APPS',
         id: 'NETFLIX + HBO',
         name: 'NETFLIX + HBO',
@@ -454,7 +454,7 @@ const database = [
         }
     },
 
-        {
+    {
         category: 'SPECIAL 12.12 APPS',
         id: 'DISNEY + VIU',
         name: 'DISNEY + VIU',
@@ -469,7 +469,7 @@ const database = [
         }
     },
 
-        {
+    {
         category: 'SPECIAL 12.12 APPS',
         id: 'DISNEY + HBO',
         name: 'DISNEY + HBO',
@@ -484,7 +484,7 @@ const database = [
         }
     },
 
-        {
+    {
         category: 'SPECIAL 12.12 APPS',
         id: 'VIU + HBO',
         name: 'VIU + HBO',
@@ -499,7 +499,7 @@ const database = [
         }
     },
 
-        {
+    {
         category: 'SPECIAL 12.12 APPS',
         id: 'CANVA + CAPCUT',
         name: 'CANVA + CAPCUT',
@@ -519,7 +519,7 @@ const database = [
         }
     },
 
-        {
+    {
         category: 'SPECIAL 12.12 APPS',
         id: 'CANVA + ALIGHT MOTION',
         name: 'CANVA + ALIGHT MOTION',
